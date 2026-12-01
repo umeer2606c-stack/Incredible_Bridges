@@ -1,54 +1,657 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Moiz</title><link rel="stylesheet" href="style.css">
+    <meta name="description" content="Explore the world's most incredible bridges, their history, records and architecture.">
+    <title>Incredible Bridges | Explore The World</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script>
+      
+    </script>
+   
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
-<body>
-    <div class="main">
-       
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Incredible Bridges</title>
-  <link rel="stylesheet" href="style.css">
-</head>
+
 <body>
 
-<header class="navbar">
+<header class="header" id="home">
+    <nav class="navbar container">
 
-  <a class="brand" href="#">
-    <img src="image.png"
-       alt="Incredible Bridges">
-  </a>
+        <a href="#home" class="logo">
+            <i class="fa-solid fa-bridge"></i>
+            <span>INCREDIBLE <b>BRIDGES</b></span>
+        </a>
 
-  <nav class="nav-links">
-    <a class="active" href="#">Home</a>
-    <a href="#">Gallery</a>
-    <a href="#">Blog</a>
-    <a href="#">Contact</a>
-  </nav>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
 
-  <div class="search">
-    <span>⌕</span>
-    <input type="search" placeholder="Search">
-  </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#history">History</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#bridges">Bridges</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact" class="contact-btn">Contact Us</a></li>
+        </ul>
 
-  <div class="socials">
-    <a href="#">f</a>
-    <a href="#">♥</a>
-    <a href="#">▶</a>
-  </div>
-
+    </nav>
 </header>
 
-</body>
-</html>
- 
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content container">
+        <span class="small-heading">DISCOVER THE ENGINEERING WONDERS</span>
+
+        <h1>Connecting The World<br>Through <span>Bridges</span></h1>
+
+        <p>
+            Explore the world's most extraordinary bridges, discover
+            their fascinating history, incredible architecture and
+            engineering achievements.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#bridges" class="btn primary-btn">Explore Bridges <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#history" class="btn outline-btn">Discover History</a>
+        </div>
     </div>
+
+    <div class="hero-bottom">
+        <span>ENGINEERING</span>
+        <span>ARCHITECTURE</span>
+        <span>HISTORY</span>
+    </div>
+</section>
+
+
+<!-- INTRODUCTION -->
+<section class="intro section-padding container">
+    <div class="intro-text">
+        <span class="section-label">WELCOME TO OUR WORLD</span>
+        <h2>Bridges Are More Than Just <span>Structures</span></h2>
+
+        <p>
+            Bridges are remarkable symbols of human creativity,
+            innovation and determination. They connect cities,
+            countries and people while overcoming natural obstacles.
+            From ancient stone bridges to modern engineering
+            masterpieces, every bridge tells a unique story.
+        </p>
+
+        <a href="#about" class="text-link">Learn More About Us <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+
+    <div class="intro-image">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=85" alt="City architecture">
+        <div class="image-caption">Connecting People, Connecting The World</div>
+    </div>
+</section>
+
+
+<!-- ACHIEVEMENT COUNTERS -->
+<section class="stats">
+    <div class="container stats-grid">
+        <div class="stat-box">
+            <i class="fa-solid fa-bridge"></i>
+            <h3>100+</h3>
+            <p>Bridges To Explore</p>
+        </div>
+
+        <div class="stat-box">
+            <i class="fa-solid fa-earth-americas"></i>
+            <h3>7</h3>
+            <p>Continents Covered</p>
+        </div>
+
+        <div class="stat-box">
+            <i class="fa-solid fa-landmark"></i>
+            <h3>2000+</h3>
+            <p>Years Of History</p>
+        </div>
+
+        <div class="stat-box">
+            <i class="fa-solid fa-award"></i>
+            <h3>50+</h3>
+            <p>Engineering Records</p>
+        </div>
+    </div>
+</section>
+
+
+<!-- HISTORICAL BRIDGES -->
+<section class="section-padding container" id="history">
+
+    <div class="section-heading">
+        <span class="section-label">A JOURNEY THROUGH TIME</span>
+        <h2>Historical Great <span>Bridges</span></h2>
+        <p>Discover the bridges that have stood the test of time.</p>
+    </div>
+
+    <div class="bridge-grid">
+
+        <article class="bridge-card">
+            <img src="https://images.unsplash.com/photo-1514890547357-a9ee288728e0?auto=format&fit=crop&w=800&q=85" alt="Rialto Bridge">
+            <div class="card-content">
+                <span class="card-tag">ITALY • EUROPE</span>
+                <h3>Rialto Bridge</h3>
+                <p>Built across Venice's Grand Canal, the Rialto Bridge is a famous symbol of Renaissance architecture.</p>
+                <span class="year">Completed: 1591</span>
+            </div>
+        </article>
+
+        <article class="bridge-card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=85" alt="Ancient bridge">
+            <div class="card-content">
+                <span class="card-tag">TURKEY • ASIA</span>
+                <h3>Malabadi Bridge</h3>
+                <p>A remarkable medieval stone arch bridge known for its impressive construction and historical importance.</p>
+                <span class="year">Completed: 12th Century</span>
+            </div>
+        </article>
+
+        <article class="bridge-card">
+            <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=800&q=85" alt="Old stone bridge">
+            <div class="card-content">
+                <span class="card-tag">ITALY • EUROPE</span>
+                <h3>Ponte Vecchio</h3>
+                <p>A medieval stone bridge in Florence, famous for its shops and beautiful historical architecture.</p>
+                <span class="year">Completed: 1345</span>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+<!-- HIGH LEVEL ACHIEVEMENTS -->
+<section class="achievement-section" id="achievements">
+    <div class="container">
+
+        <div class="section-heading light-heading">
+            <span class="section-label">HUMAN INNOVATION</span>
+            <h2>High-Level Engineering <span>Achievements</span></h2>
+            <p>Some of the most remarkable engineering accomplishments in bridge history.</p>
+        </div>
+
+        <div class="achievement-grid">
+
+            <div class="achievement-card">
+                <i class="fa-solid fa-ruler-horizontal"></i>
+                <h3>Longest Bridges</h3>
+                <p>Explore extraordinary bridges that stretch across vast distances.</p>
+                <a href="#records">Explore More <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="achievement-card">
+                <i class="fa-solid fa-arrow-up"></i>
+                <h3>Tallest Bridges</h3>
+                <p>Discover incredible structures rising high above the ground.</p>
+                <a href="#records">Explore More <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="achievement-card">
+                <i class="fa-solid fa-mountain"></i>
+                <h3>Highest Bridges</h3>
+                <p>Discover bridges crossing deep valleys and challenging landscapes.</p>
+                <a href="#records">Explore More <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="achievement-card">
+                <i class="fa-solid fa-hourglass-half"></i>
+                <h3>Oldest Bridges</h3>
+                <p>Explore historic bridges that have survived through generations.</p>
+                <a href="#records">Explore More <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- BRIDGE RECORDS -->
+<section class="section-padding container" id="records">
+
+    <div class="section-heading">
+        <span class="section-label">WORLD RECORDS</span>
+        <h2>Extraordinary Bridge <span>Records</span></h2>
+        <p>Discover some of the world's most impressive bridges.</p>
+    </div>
+
+    <div class="records-grid">
+
+        <div class="record-card">
+            <span class="record-number">01</span>
+            <h3>Longest Bridge</h3>
+            <h4>Danyang–Kunshan Grand Bridge</h4>
+            <p>China</p>
+            <strong>164.8 KM</strong>
+            <small>Approximate total length</small>
+        </div>
+
+        <div class="record-card">
+            <span class="record-number">02</span>
+            <h3>Highest Bridge Deck</h3>
+            <h4>Huajiang Grand Canyon Bridge</h4>
+            <p>China</p>
+            <strong>625 M</strong>
+            <small>Deck above the river</small>
+        </div>
+
+        <div class="record-card">
+            <span class="record-number">03</span>
+            <h3>Tallest Bridge Structure</h3>
+            <h4>Millau Viaduct</h4>
+            <p>France</p>
+            <strong>343 M</strong>
+            <small>Maximum structural height</small>
+        </div>
+
+        <div class="record-card">
+            <span class="record-number">04</span>
+            <h3>Historic Stone Bridge</h3>
+            <h4>Ponte Vecchio</h4>
+            <p>Florence, Italy</p>
+            <strong>1345</strong>
+            <small>Present bridge completed</small>
+        </div>
+
+    </div>
+
+    <p class="record-note">Note: Bridge records use different measurement categories. Figures are approximate and refer to the stated category.</p>
+</section>
+
+
+<!-- ICONIC BRIDGES -->
+<section class="iconic-section" id="bridges">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">WORLD FAMOUS LANDMARKS</span>
+            <h2>Explore Iconic <span>Bridges</span></h2>
+            <p>Find extraordinary bridges from different parts of the world.</p>
+        </div>
+
+        <div class="filter-area">
+            <button class="filter-btn active" data-filter="all">All Bridges</button>
+            <button class="filter-btn" data-filter="asia">Asia</button>
+            <button class="filter-btn" data-filter="europe">Europe</button>
+            <button class="filter-btn" data-filter="north-america">North America</button>
+            <button class="filter-btn" data-filter="south-america">South America</button>
+            <button class="filter-btn" data-filter="africa">Africa</button>
+            <button class="filter-btn" data-filter="oceania">Oceania</button>
+        </div>
+
+        <div class="bridge-grid filter-grid">
+
+            <article class="bridge-card filter-card" data-continent="north-america">
+                <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=800&q=85" alt="Golden Gate Bridge">
+                <div class="card-content">
+                    <span class="card-tag">USA • NORTH AMERICA</span>
+                    <h3>Golden Gate Bridge</h3>
+                    <p>A world-famous suspension bridge in San Francisco, recognized for its distinctive orange-red appearance.</p>
+                    <span class="year">Completed: 1937</span>
+                </div>
+            </article>
+
+            <article class="bridge-card filter-card" data-continent="europe">
+                <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=800&q=85" alt="Tower Bridge">
+                <div class="card-content">
+                    <span class="card-tag">UK • EUROPE</span>
+                    <h3>Tower Bridge</h3>
+                    <p>A famous London landmark combining Victorian architecture with a movable bascule bridge.</p>
+                    <span class="year">Completed: 1894</span>
+                </div>
+            </article>
+
+            <article class="bridge-card filter-card" data-continent="asia">
+                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=85" alt="Japanese architecture">
+                <div class="card-content">
+                    <span class="card-tag">JAPAN • ASIA</span>
+                    <h3>Akashi Kaikyo Bridge</h3>
+                    <p>A spectacular suspension bridge connecting Kobe with Awaji Island in Japan.</p>
+                    <span class="year">Completed: 1998</span>
+                </div>
+            </article>
+
+            <article class="bridge-card filter-card" data-continent="europe">
+                <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=85" alt="Mountain bridge landscape">
+                <div class="card-content">
+                    <span class="card-tag">FRANCE • EUROPE</span>
+                    <h3>Millau Viaduct</h3>
+                    <p>An engineering masterpiece spanning the Tarn Valley in southern France.</p>
+                    <span class="year">Completed: 2004</span>
+                </div>
+            </article>
+
+            <article class="bridge-card filter-card" data-continent="oceania">
+                <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=800&q=85" alt="Sydney Harbour">
+                <div class="card-content">
+                    <span class="card-tag">AUSTRALIA • OCEANIA</span>
+                    <h3>Sydney Harbour Bridge</h3>
+                    <p>An iconic steel arch bridge and one of Australia's most recognizable landmarks.</p>
+                    <span class="year">Completed: 1932</span>
+                </div>
+            </article>
+
+            <article class="bridge-card filter-card" data-continent="asia">
+                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=85" alt="Dubai city">
+                <div class="card-content">
+                    <span class="card-tag">CHINA • ASIA</span>
+                    <h3>Modern Chinese Bridges</h3>
+                    <p>Explore China's remarkable collection of modern bridges and large-scale infrastructure.</p>
+                    <span class="year">Modern Engineering</span>
+                </div>
+            </article>
+
+            <article class="bridge-card filter-card" data-continent="south-america">
+                <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=800&q=85" alt="South American landscape">
+                <div class="card-content">
+                    <span class="card-tag">BRAZIL • SOUTH AMERICA</span>
+                    <h3>Octávio Frias Bridge</h3>
+                    <p>A distinctive cable-stayed bridge in São Paulo, famous for its unusual X-shaped tower.</p>
+                    <span class="year">Completed: 2008</span>
+                </div>
+            </article>
+
+            <article class="bridge-card filter-card" data-continent="africa">
+                <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=800&q=85" alt="African landscape">
+                <div class="card-content">
+                    <span class="card-tag">EGYPT • AFRICA</span>
+                    <h3>Modern Nile Bridges</h3>
+                    <p>Discover bridges that connect communities across the historic Nile River.</p>
+                    <span class="year">Modern Infrastructure</span>
+                </div>
+            </article>
+
+        </div>
+
+        <p class="no-results" id="noResults">No bridges found in this continent.</p>
+
+    </div>
+</section>
+
+
+<!-- MODERN BRIDGES -->
+<section class="modern-section">
+    <div class="modern-overlay"></div>
+
+    <div class="container modern-content">
+        <span class="section-label">THE FUTURE OF ENGINEERING</span>
+        <h2>Modern Bridges,<br>Unlimited <span>Possibilities</span></h2>
+        <p>
+            Modern bridge engineering combines advanced materials,
+            innovative design and technology to create structures
+            that connect the world in extraordinary ways.
+        </p>
+        <a href="#gallery" class="btn primary-btn">View Our Gallery</a>
+    </div>
+</section>
+
+
+<!-- GALLERY -->
+<section class="section-padding container" id="gallery">
+
+    <div class="section-heading">
+        <span class="section-label">VISUAL COLLECTION</span>
+        <h2>Bridge Image <span>Gallery</span></h2>
+        <p>Explore stunning views of architectural masterpieces.</p>
+    </div>
+
+    <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=900&q=85" alt="Golden Gate Bridge">
+        <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=900&q=85" alt="London architecture">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=85" alt="City architecture">
+        <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=900&q=85" alt="Sydney landscape">
+        <img src="https://images.unsplash.com/photo-1514890547357-a9ee288728e0?auto=format&fit=crop&w=900&q=85" alt="Venice architecture">
+        <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=900&q=85" alt="Historical architecture">
+    </div>
+
+</section>
+
+
+<!-- TRAVEL ADVERTISEMENT -->
+<section class="travel-section">
+    <div class="container travel-content">
+
+        <div>
+            <span class="section-label">PLAN YOUR NEXT ADVENTURE</span>
+            <h2>Discover The World.<br>Visit Incredible Bridges.</h2>
+            <p>Plan your journey and explore famous bridges around the world.</p>
+        </div>
+
+        <div class="travel-buttons">
+            <a href="https://www.google.com/travel/flights" target="_blank" rel="noopener" class="travel-btn">
+                <i class="fa-solid fa-plane"></i>
+                Explore Flights
+            </a>
+
+            <a href="https://www.google.com/travel" target="_blank" rel="noopener" class="travel-btn">
+                <i class="fa-solid fa-bus"></i>
+                Plan Your Travel
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ABOUT US -->
+<section class="section-padding container" id="about">
+
+    <div class="about-grid">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1000&q=85" alt="Bridge architecture">
+        </div>
+
+        <div class="about-content">
+            <span class="section-label">WHO WE ARE</span>
+            <h2>About <span>Incredible Bridges</span></h2>
+
+            <p>
+                Incredible Bridges is an informational platform
+                dedicated to exploring the world's most remarkable
+                bridges. Our goal is to share knowledge about
+                bridge history, engineering, architecture and
+                cultural importance.
+            </p>
+
+            <p>
+                We aim to make learning about bridges interesting
+                and accessible by bringing historical facts,
+                engineering achievements and beautiful photographs
+                together in one place.
+            </p>
+
+            <a href="#contact" class="btn primary-btn">Get In Touch</a>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- FAQ -->
+<section class="faq-section" id="faq">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">GOT QUESTIONS?</span>
+            <h2>Frequently Asked <span>Questions</span></h2>
+        </div>
+
+        <div class="faq-list">
+
+            <details>
+                <summary>What is Incredible Bridges?</summary>
+                <p>It is an informational platform that explores famous bridges, their history, architecture and engineering achievements.</p>
+            </details>
+
+            <details>
+                <summary>Can I explore bridges by continent?</summary>
+                <p>Yes, you can use our continent filter to discover bridges from different regions of the world.</p>
+            </details>
+
+            <details>
+                <summary>Does this website provide historical information?</summary>
+                <p>Yes, the website includes historical information, completion dates and interesting facts about different bridges.</p>
+            </details>
+
+            <details>
+                <summary>Can I submit feedback?</summary>
+                <p>Yes, visitors can submit their feedback through our feedback form.</p>
+            </details>
+
+            <details>
+                <summary>Can I use this website to plan a trip?</summary>
+                <p>Yes, our travel section provides links to external travel services to help visitors plan their journeys.</p>
+            </details>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- FEEDBACK -->
+<section class="feedback-section" id="feedback">
+    <div class="container feedback-container">
+
+        <div class="feedback-info">
+            <span class="section-label">YOUR OPINION MATTERS</span>
+            <h2>Share Your <span>Feedback</span></h2>
+            <p>
+                We value your thoughts. Tell us about your experience
+                and help us improve Incredible Bridges.
+            </p>
+        </div>
+
+        <form class="feedback-form" id="feedbackForm">
+
+            <input type="text" placeholder="Your Full Name" required>
+
+            <input type="email" placeholder="Your Email Address" required>
+
+            <select required>
+                <option value="">Rate Your Experience</option>
+                <option>Excellent</option>
+                <option>Very Good</option>
+                <option>Good</option>
+                <option>Average</option>
+            </select>
+
+            <textarea placeholder="Write your feedback here..." rows="5" required></textarea>
+
+            <button type="submit" class="btn primary-btn">
+                Submit Feedback <i class="fa-solid fa-paper-plane"></i>
+            </button>
+
+            <p id="feedbackMessage"></p>
+
+        </form>
+
+    </div>
+</section>
+
+
+<!-- CONTACT -->
+<section class="contact-section section-padding" id="contact">
+    <div class="container">
+
+        <div class="section-heading light-heading">
+            <span class="section-label">LET'S CONNECT</span>
+            <h2>Contact <span>Us</span></h2>
+            <p>Have questions or suggestions? We would love to hear from you.</p>
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-card">
+                <i class="fa-solid fa-envelope"></i>
+                <h3>Email Address</h3>
+                <p>info@incrediblebridges.com</p>
+            </div>
+
+            <div class="contact-card">
+                <i class="fa-solid fa-location-dot"></i>
+                <h3>Our Address</h3>
+                <p>Karachi, Pakistan</p>
+            </div>
+
+            <div class="contact-card">
+                <i class="fa-solid fa-phone"></i>
+                <h3>Phone Number</h3>
+                <p>+92 XXX XXXXXXX</p>
+            </div>
+
+        </div>
+
+        <p class="contact-note">
+            Note: The contact details above are demonstration placeholders.
+            Replace them with your organization's verified contact information.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- SITEMAP -->
+<section class="sitemap-section container" id="sitemap">
+    <h3>Website Sitemap</h3>
+
+    <div class="sitemap-links">
+        <a href="#home">Home</a>
+        <a href="#history">Historical Bridges</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#records">Bridge Records</a>
+        <a href="#bridges">Iconic Bridges</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About Us</a>
+        <a href="#faq">FAQ</a>
+        <a href="#feedback">Feedback</a>
+        <a href="#contact">Contact Us</a>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container footer-content">
+
+        <a href="#home" class="logo footer-logo">
+            <i class="fa-solid fa-bridge"></i>
+            <span>INCREDIBLE <b>BRIDGES</b></span>
+        </a>
+
+        <p>Connecting The World Through Engineering & History.</p>
+
+        <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Incredible Bridges. All Rights Reserved.</p>
+            <a href="#home">Back To Top ↑</a>
+        </div>
+
+    </div>
+</footer>
+
+
+<script src="script.js"></script>
 
 </body>
 </html>
